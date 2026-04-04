@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Whole Foods Market — Marketing Measurement Intelligence Brief</title>
+<title>WFM: The Measurement Gap</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
@@ -202,6 +202,22 @@
     font-size: 15.5px;
   }
 
+  /* ── BOLD CALLOUT ── */
+  .bold-callout {
+    background: var(--card-bg);
+    border-left: 4px solid var(--wf-green);
+    border-radius: 0 4px 4px 0;
+    padding: 22px 28px;
+    margin-bottom: 18px;
+  }
+
+  .bold-callout p {
+    font-weight: 500;
+    color: var(--ink);
+    margin: 0;
+    font-size: 15.5px;
+  }
+
   /* ── PRESSURE CARDS ── */
   .pressure-grid {
     display: grid;
@@ -394,24 +410,24 @@
     align-items: center;
     text-align: center;
     flex: 1;
-    min-width: 150px;
-    max-width: 200px;
-    padding: 0 8px;
+    min-width: 120px;
+    max-width: 180px;
+    padding: 0 4px;
   }
 
   .node-circle {
-    width: 64px;
-    height: 64px;
+    width: 52px;
+    height: 52px;
     border-radius: 50%;
     background: var(--wf-green);
     color: #fff;
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 13px;
+    font-size: 12px;
     font-weight: 600;
     font-family: 'DM Mono', monospace;
-    margin-bottom: 14px;
+    margin-bottom: 10px;
     position: relative;
     z-index: 2;
     box-shadow: 0 4px 16px rgba(0,103,75,0.25);
@@ -419,9 +435,9 @@
 
   .node-name {
     font-weight: 500;
-    font-size: 14.5px;
+    font-size: 12px;
     color: var(--ink);
-    margin-bottom: 8px;
+    margin-bottom: 6px;
     line-height: 1.3;
   }
 
@@ -448,49 +464,18 @@
 
   @media (max-width: 700px) {
     .map-flow {
-      flex-direction: column;
-      align-items: center;
-      gap: 8px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px 16px;
+      justify-items: center;
     }
     .map-connector {
-      transform: rotate(90deg);
-      padding-top: 0;
-      margin: 4px 0;
+      display: none;
     }
     .map-node {
-      max-width: 280px;
+      max-width: 200px;
+      min-width: auto;
     }
-  }
-
-  /* ── STAT CALLOUTS ── */
-  .stat-row {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
-    gap: 12px;
-    margin: 28px 0;
-  }
-
-  .stat-block {
-    background: var(--card-bg);
-    border: 1px solid var(--rule);
-    border-radius: 4px;
-    padding: 20px;
-    text-align: center;
-  }
-
-  .stat-num {
-    font-family: 'Playfair Display', serif;
-    font-size: 32px;
-    font-weight: 700;
-    color: var(--wf-green);
-    line-height: 1;
-    margin-bottom: 6px;
-  }
-
-  .stat-desc {
-    font-size: 12px;
-    color: var(--ink-faint);
-    line-height: 1.4;
   }
 
   /* ── CLOSING ── */
@@ -501,29 +486,10 @@
     margin-top: 28px;
   }
 
-  .closing-block h3 {
-    font-family: 'Playfair Display', serif;
-    color: #fff;
-    font-size: 18px;
-    margin-bottom: 14px;
-  }
-
   .closing-block p {
     color: rgba(255,255,255,0.85);
     font-size: 15px;
     margin: 0;
-  }
-
-  /* ── SECTION BULLETS ── */
-  section ul {
-    color: var(--ink-soft);
-    font-size: 15.5px;
-    margin-bottom: 18px;
-    padding-left: 20px;
-  }
-
-  section ul li {
-    margin-bottom: 8px;
   }
 
   /* ── FOOTER ── */
@@ -572,7 +538,7 @@
 <!-- HEADER -->
 <header>
   <div class="header-inner">
-    <h1>Whole Foods Market:<br><em>The Measurement Gap Behind a Premium Brand</em></h1>
+    <h1>WFM: <em>The Measurement Gap</em></h1>
     <div class="header-meta">
       <span><strong>Prepared by</strong> Thomas Detillion</span>
       <span><strong>Date</strong> April 2026</span>
@@ -598,7 +564,10 @@
   <section id="origin">
     <div class="section-label">Why This Brief</div>
     <h2>A familiar brand. A new lens.</h2>
-    <p>Whole Foods sits at an interesting inflection point: a loyal, high-value customer base, Amazon's full ecosystem behind them, and an aggressive omnichannel expansion underway. The brands that win this next phase won't just market well — they'll measure well. Data will dictate who grows and who guesses.</p>
+    <p>I first dug into Whole Foods' customer data challenges at Accenture, where I pitched a meal planning app based on dietary preferences and inventory. What I didn't understand then was the measurement infrastructure problem sitting underneath that vision.</p>
+    <div class="bold-callout">
+      <p>Whole Foods has Amazon's ecosystem and one of grocery's most loyal customer bases — but Amazon can only see what Prime members scan. TransUnion fills that gap, connecting every shopper across every touchpoint so the measurement actually reflects reality.</p>
+    </div>
   </section>
 
   <!-- SITUATION -->
@@ -606,36 +575,23 @@
     <div class="section-label">01 — Business Situation</div>
     <h2>Three forces reshaping how Whole Foods markets and measures.</h2>
 
-    <div class="stat-row">
-      <div class="stat-block">
-        <div class="stat-num">20K+</div>
-        <div class="stat-desc">items with price reductions in 2024 — ~25% of total assortment</div>
-      </div>
-      <div class="stat-block">
-        <div class="stat-num">500+</div>
-        <div class="stat-desc">US locations, now supplemented by new "Daily Shop" formats</div>
-      </div>
-      <div class="stat-block">
-        <div class="stat-num">3</div>
-        <div class="stat-desc">distinct shopper generations needing different marketing approaches</div>
-      </div>
-    </div>
+    <p>There are several primary forces reshaping how Whole Foods markets.</p>
 
     <div class="pressure-grid">
       <div class="pressure-card">
         <div class="card-num">01</div>
-        <h3>Touchpoints are multiplying fast</h3>
-        <p>New "Daily Shop" urban formats, plus full stores, Prime delivery, and the Amazon app — a single shopper can hit half a dozen surfaces before buying. Every new touchpoint is another variable the measurement system has to track.</p>
+        <h3>Grocery Opportunity</h3>
+        <p>Whole Foods sits at an inflection point: a loyal, high-value customer base, Amazon's full ecosystem behind them, and an aggressive omnichannel expansion.</p>
       </div>
       <div class="pressure-card">
         <div class="card-num">02</div>
-        <h3>The customer base is fragmenting</h3>
-        <p>Eco-minded Boomers, health-focused Millennials, price-sensitive Gen Z — each with different purchase triggers, channel habits, and promo responses. One marketing strategy doesn't reach all three.</p>
+        <h3>Expansion is multiplying touchpoints.</h3>
+        <p>The rollout of "Daily Shop" formats layered on top of full stores, Prime delivery, and the Amazon app means a single shopper can interact with the brand across half a dozen surfaces before purchasing.</p>
       </div>
       <div class="pressure-card">
         <div class="card-num">03</div>
-        <h3>The pricing bet needs proof</h3>
-        <p>Cutting prices on 25% of the assortment is a big move. Leadership needs to know: which segments responded? Which channels drove awareness? Is this acquiring new buyers or rewarding existing ones? Without precise measurement, it's a guess.</p>
+        <h3>The customer base is fragmenting.</h3>
+        <p>Whole Foods now serves multiple segments with different purchase triggers, channel preferences, and responses to promotion.</p>
       </div>
     </div>
   </section>
@@ -644,10 +600,10 @@
 
   <!-- BREAKDOWN -->
   <section id="breakdown">
-    <div class="section-label">02 — Where Measurement Breaks Down</div>
+    <div class="section-label">02 — Problem: Where Measurement Breaks Down</div>
     <h2>The attribution gap is structural, not a tooling problem.</h2>
 
-    <p>Whole Foods has Amazon's data infrastructure — but it has a well-known blind spot. In-store attribution only connects digital ads to purchases when a customer is a Prime member <em>and</em> scans at checkout. Everyone else vanishes from the measurement picture right at the moment of conversion.</p>
+    <p>Amazon's in-store attribution only connects digital ads to purchases when a customer is a Prime member <em>and</em> scans their membership code at checkout. Every other shopper disappears from the measurement picture.</p>
 
     <div class="journey-diagram">
       <div class="journey-title">A Typical Shopper Journey — Where Attribution Breaks</div>
@@ -682,18 +638,10 @@
       </div>
       <div class="gap-callout">
         <div class="icon">⚠️</div>
-        <p>Three tracked touchpoints, real spend — zero attributable conversion. The report says the campaign "didn't convert." Budget gets cut. The shopper who actually bought is invisible.</p>
+        <p>A significant share of in-store grocery shoppers don't scan loyalty cards consistently, shop across formats, or aren't Prime members, which leads to a systematic under-attribution of digital spend that makes channel ROI look worse than it is.</p>
       </div>
     </div>
 
-    <p>This isn't an edge case. A big share of in-store grocery shoppers don't scan loyalty cards consistently, shop across formats, or aren't Prime members. The result:</p>
-    <ul>
-      <li>Systematic under-attribution of digital spend</li>
-      <li>Channel ROI looks worse than it actually is</li>
-      <li>Budget decisions made on incomplete data</li>
-    </ul>
-
-    <p>On top of that, Whole Foods runs promotions across in-store displays, Amazon DSP, influencer content, email, and paid social all at once. Without a unified identity layer, each channel self-reports its own numbers. Those numbers don't reconcile — and nobody can confidently say which combination actually moved the needle.</p>
   </section>
 
   <hr class="rule">
@@ -702,7 +650,7 @@
   <section id="solution">
     <div class="section-label">03 — The TransUnion Stack Applied</div>
     <h2>Four tools. One connected answer.</h2>
-    <p>Here's how TransUnion's measurement capabilities map to the gaps above — each tool feeds into the next.</p>
+    <p>TransUnion's tools can provide Whole Foods with the data they need to be successful.</p>
 
     <div class="solution-map">
       <div class="map-flow">
@@ -710,7 +658,7 @@
         <div class="map-node">
           <div class="node-circle">01</div>
           <div class="node-name">Identity Resolution</div>
-          <div class="node-desc">Matches in-store buyers to their digital journeys using 250M+ identity signals — not just Prime scans. This is the foundation everything else depends on.</div>
+          <div class="node-desc">TransUnion's identity graph covers 250M+ US adults across online and offline signals. It connects the in-store shopper who didn't scan to the digital journey that preceded their visit. This is the foundation layer.</div>
         </div>
 
         <div class="map-connector">
@@ -722,7 +670,7 @@
         <div class="map-node">
           <div class="node-circle">02</div>
           <div class="node-name">Segmentation</div>
-          <div class="node-desc">With identity resolved, 500+ household attributes reveal which segments actually responded to the pricing shift — new buyers or existing loyalists.</div>
+          <div class="node-desc">TransUnion's 500+ consumer data attributes per household enable precise response analysis rather than blended averages.</div>
         </div>
 
         <div class="map-connector">
@@ -734,7 +682,7 @@
         <div class="map-node">
           <div class="node-circle">03</div>
           <div class="node-name">Multi-Touch Attribution</div>
-          <div class="node-desc">Tracks individual journeys across Instagram, DSP, email, and in-store — giving real credit to each touchpoint instead of defaulting to last-click.</div>
+          <div class="node-desc">MTA tracks how individual shoppers moved across touchpoints before purchasing — assigning credit across Instagram, DSP, email, and in-store promotion rather than defaulting to last-click attribution.</div>
         </div>
 
         <div class="map-connector">
@@ -746,7 +694,7 @@
         <div class="map-node">
           <div class="node-circle">04</div>
           <div class="node-name">Marketing Mix Modeling</div>
-          <div class="node-desc">Zooms out to portfolio level — how much lift came from DSP vs. in-store promos vs. influencers? Where should next year's budget actually go?</div>
+          <div class="node-desc">MMM zooms out to the portfolio level and converts marketing spend from a line item into a strategic investment.</div>
         </div>
 
       </div>
@@ -757,16 +705,11 @@
 
   <!-- RECOMMENDATION -->
   <section id="recommendation">
-    <div class="section-label">04 — Recommendation</div>
+    <div class="section-label">04 — Closing Thoughts</div>
     <h2>The question for Whole Foods leadership.</h2>
 
-    <p>This isn't a failure of effort — it's a structural limitation of walled-garden data. Amazon's attribution works well inside its own ecosystem. The gap is at the boundary: shoppers who touch Amazon's channels but convert in ways the system can't see.</p>
-
-    <p>Closing that gap doesn't mean replacing Amazon's infrastructure. It means adding a layer above it — connecting signals Amazon can't connect, resolving identities Amazon doesn't own, and giving the marketing team a unified picture they can actually act on.</p>
-
     <div class="closing-block">
-      <h3>The Through-Line</h3>
-      <p>The personalization concept I built for Whole Foods at Accenture was the front-end vision. TransUnion's identity and measurement stack is the infrastructure that makes it real at scale.</p>
+      <p>The technology to close this gap exists. TransUnion connects the shoppers Amazon can't see, turns incomplete attribution into a full picture, and gives Whole Foods leadership the confidence to act on what they're already spending.</p>
     </div>
   </section>
 
